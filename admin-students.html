@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Students - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Admin</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="admin-dashboard.html">Dashboard</a></li>
+        <li class="active"><a href="admin-students.html">Students</a></li>
+        <li><a href="admin-teachers.html">Teachers</a></li>
+        <li><a href="admin-courses.html">Courses</a></li>
+        <li><a href="admin-reports.html">Reports</a></li>
+        <li><a href="admin-activity.html">Activity Logs</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>Manage Students</h1>
+      <div class="panel">
+        <ul class="list">
+          <li>Aravind K <span class="tag">Year 2</span></li>
+          <li>Divya S <span class="tag">Year 3</span></li>
+          <li>Hari Priya <span class="tag">Year 2</span></li>
+          <li>Karthik R <span class="tag">Year 1</span></li>
+          <li>Meena S <span class="tag">Year 2</span></li>
+        </ul>
+        <button class="submit-btn" id="addStudentBtn">+ Add New Student</button>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

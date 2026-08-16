@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Insights - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Student</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="student-dashboard.html">Dashboard</a></li>
+        <li><a href="student-courses.html">My Courses</a></li>
+        <li><a href="student-attendance.html">Attendance</a></li>
+        <li><a href="student-assignments.html">Assignments</a></li>
+        <li><a href="student-grades.html">Grades</a></li>
+        <li class="active"><a href="student-ai-insights.html">AI Insights</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>AI Insights</h1>
+      <div class="panel ai-panel" style="grid-column: unset;">
+        <h2>Personalized Recommendations</h2>
+        <p>⚠️ Your attendance in <strong>Complex Analysis</strong> is 68% — below the safe threshold. Attend upcoming classes to avoid academic risk.</p>
+        <p>📈 Your assignment scores have improved 12% over the last month. Keep it up!</p>
+        <p>💡 Suggested focus area: revise limits and continuity before the next Calculus test.</p>
+        <p>🎯 Predicted grade if current trend continues: <strong>B+</strong></p>
+        <p>📚 Recommended: spend 2 extra hours/week on Complex Analysis to improve your grade to B by next term.</p>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>

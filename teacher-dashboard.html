@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Teacher</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+  <ul>
+    <li class="active"><a href="teacher-dashboard.html">Dashboard</a></li>
+    <li><a href="teacher-classes.html">My Classes</a></li>
+    <li><a href="teacher-attendance.html">Attendance</a></li>
+    <li><a href="teacher-assignments.html">Assignments</a></li>
+    <li><a href="teacher-exams.html">Exams & Marks</a></li>
+    <li><a href="teacher-students.html">Students</a></li>
+  </ul>
+</aside>
+
+    <main class="dashboard-content">
+      <h1>Teacher Dashboard</h1>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <h3>Classes Assigned</h3>
+          <p class="stat-number">4</p>
+        </div>
+        <div class="stat-card">
+          <h3>Total Students</h3>
+          <p class="stat-number">142</p>
+        </div>
+        <div class="stat-card">
+          <h3>Pending Grading</h3>
+          <p class="stat-number">9</p>
+        </div>
+        <div class="stat-card">
+          <h3>Avg. Attendance</h3>
+          <p class="stat-number">78%</p>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel">
+          <h2>Mark Attendance</h2>
+          <select id="classSelect" class="dropdown">
+            <option>Integral Calculus - Section A</option>
+            <option>Complex Analysis - Section B</option>
+            <option>Engineering Physics - Section A</option>
+          </select>
+          <ul class="list" id="studentAttendanceList">
+            <li>Aravind K <button class="tag present" data-status="present">Present</button></li>
+            <li>Divya S <button class="tag present" data-status="present">Present</button></li>
+            <li>Hari Priya <button class="tag absent" data-status="absent">Absent</button></li>
+            <li>Karthik R <button class="tag present" data-status="present">Present</button></li>
+          </ul>
+          <button class="submit-btn" id="submitAttendance">Submit Attendance</button>
+        </section>
+
+        <section class="panel">
+          <h2>Create Assignment</h2>
+          <form id="assignmentForm">
+            <input type="text" placeholder="Assignment Title" required>
+            <select>
+              <option>Integral Calculus</option>
+              <option>Complex Analysis</option>
+              <option>Engineering Physics</option>
+            </select>
+            <input type="date" required>
+            <textarea placeholder="Assignment description..." rows="3"></textarea>
+            <button type="submit" class="submit-btn">Create Assignment</button>
+          </form>
+        </section>
+
+        <section class="panel">
+          <h2>Enter Exam Marks</h2>
+          <select class="dropdown">
+            <option>Mid-Term - Integral Calculus</option>
+            <option>Mid-Term - Complex Analysis</option>
+          </select>
+          <ul class="list">
+            <li>Aravind K <input type="number" class="mark-input" placeholder="Marks" min="0" max="100"></li>
+            <li>Divya S <input type="number" class="mark-input" placeholder="Marks" min="0" max="100"></li>
+            <li>Hari Priya <input type="number" class="mark-input" placeholder="Marks" min="0" max="100"></li>
+          </ul>
+          <button class="submit-btn" id="submitMarks">Save Marks</button>
+        </section>
+
+        <section class="panel ai-panel">
+          <h2>Class Insights</h2>
+          <p>⚠️ Section B attendance dropped 15% this month — consider a check-in with the class.</p>
+          <p>📊 3 students are at academic risk based on recent assignment scores.</p>
+          <p>✅ Overall class performance is trending upward compared to last term.</p>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="dashboard.js"></script>
+  <script src="teacher.js"></script>
+</body>
+</html>

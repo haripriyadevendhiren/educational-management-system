@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Courses - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Student</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="student-dashboard.html">Dashboard</a></li>
+        <li class="active"><a href="student-courses.html">My Courses</a></li>
+        <li><a href="student-attendance.html">Attendance</a></li>
+        <li><a href="student-assignments.html">Assignments</a></li>
+        <li><a href="student-grades.html">Grades</a></li>
+        <li><a href="student-ai-insights.html">AI Insights</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>My Courses</h1>
+      <div class="dashboard-grid">
+        <section class="panel">
+          <h2>Integral Calculus</h2>
+          <p>Instructor: Dr. Meera Nair</p>
+          <p>Schedule: Mon, Wed, Fri - 9:00 AM</p>
+          <span class="tag">Ongoing</span>
+        </section>
+        <section class="panel">
+          <h2>Complex Analysis</h2>
+          <p>Instructor: Prof. Suresh Kumar</p>
+          <p>Schedule: Tue, Thu - 11:00 AM</p>
+          <span class="tag">Ongoing</span>
+        </section>
+        <section class="panel">
+          <h2>Engineering Physics</h2>
+          <p>Instructor: Dr. Anjali Rao</p>
+          <p>Schedule: Mon, Wed - 2:00 PM</p>
+          <span class="tag">Ongoing</span>
+        </section>
+        <section class="panel">
+          <h2>English Communication</h2>
+          <p>Instructor: Ms. Priya Das</p>
+          <p>Schedule: Fri - 10:00 AM</p>
+          <span class="tag">Ongoing</span>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>

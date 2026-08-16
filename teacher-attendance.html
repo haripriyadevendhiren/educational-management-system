@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Attendance - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Teacher</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="teacher-dashboard.html">Dashboard</a></li>
+        <li><a href="teacher-classes.html">My Classes</a></li>
+        <li class="active"><a href="teacher-attendance.html">Attendance</a></li>
+        <li><a href="teacher-assignments.html">Assignments</a></li>
+        <li><a href="teacher-exams.html">Exams & Marks</a></li>
+        <li><a href="teacher-students.html">Students</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>Mark Attendance</h1>
+      <div class="panel">
+        <select class="dropdown">
+          <option>Integral Calculus - Section A</option>
+          <option>Complex Analysis - Section B</option>
+          <option>Engineering Physics - Section A</option>
+        </select>
+        <ul class="list">
+          <li>Aravind K <button class="tag present">Present</button></li>
+          <li>Divya S <button class="tag present">Present</button></li>
+          <li>Hari Priya <button class="tag absent">Absent</button></li>
+          <li>Karthik R <button class="tag present">Present</button></li>
+          <li>Meena S <button class="tag present">Present</button></li>
+        </ul>
+        <button class="submit-btn" id="submitAttendance">Submit Attendance</button>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+  <script src="teacher.js"></script>
+</body>
+</html>

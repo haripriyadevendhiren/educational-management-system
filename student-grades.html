@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grades - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Student</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="student-dashboard.html">Dashboard</a></li>
+        <li><a href="student-courses.html">My Courses</a></li>
+        <li><a href="student-attendance.html">Attendance</a></li>
+        <li><a href="student-assignments.html">Assignments</a></li>
+        <li class="active"><a href="student-grades.html">Grades</a></li>
+        <li><a href="student-ai-insights.html">AI Insights</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>Grades</h1>
+      <div class="stats-row">
+        <div class="stat-card">
+          <h3>Overall Grade</h3>
+          <p class="stat-number">B+</p>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Subject-wise Grades</h2>
+        <ul class="list">
+          <li>Integral Calculus <span class="tag">A-</span></li>
+          <li>Complex Analysis <span class="tag due">C+</span></li>
+          <li>Engineering Physics <span class="tag">B+</span></li>
+          <li>English Communication <span class="tag">A</span></li>
+        </ul>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+</html>

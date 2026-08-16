@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignments - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Teacher</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="teacher-dashboard.html">Dashboard</a></li>
+        <li><a href="teacher-classes.html">My Classes</a></li>
+        <li><a href="teacher-attendance.html">Attendance</a></li>
+        <li class="active"><a href="teacher-assignments.html">Assignments</a></li>
+        <li><a href="teacher-exams.html">Exams & Marks</a></li>
+        <li><a href="teacher-students.html">Students</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>Create Assignment</h1>
+      <div class="panel">
+        <form id="assignmentForm">
+          <input type="text" placeholder="Assignment Title" required>
+          <select>
+            <option>Integral Calculus</option>
+            <option>Complex Analysis</option>
+            <option>Engineering Physics</option>
+          </select>
+          <input type="date" required>
+          <textarea placeholder="Assignment description..." rows="3"></textarea>
+          <button type="submit" class="submit-btn">Create Assignment</button>
+        </form>
+      </div>
+      <div class="panel" style="margin-top:20px;">
+        <h2>Pending Grading</h2>
+        <ul class="list">
+          <li>Calculus Assignment 2 - Aravind K <span class="tag due">Not graded</span></li>
+          <li>Physics Lab - Divya S <span class="tag due">Not graded</span></li>
+        </ul>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+  <script src="teacher.js"></script>
+</body>
+</html>

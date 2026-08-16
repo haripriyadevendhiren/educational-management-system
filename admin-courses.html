@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Courses - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Admin</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="admin-dashboard.html">Dashboard</a></li>
+        <li><a href="admin-students.html">Students</a></li>
+        <li><a href="admin-teachers.html">Teachers</a></li>
+        <li class="active"><a href="admin-courses.html">Courses</a></li>
+        <li><a href="admin-reports.html">Reports</a></li>
+        <li><a href="admin-activity.html">Activity Logs</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>Manage Courses</h1>
+      <div class="panel">
+        <ul class="list">
+          <li>Integral Calculus <span class="tag">37 students</span></li>
+          <li>Complex Analysis <span class="tag">29 students</span></li>
+          <li>Engineering Physics <span class="tag">45 students</span></li>
+          <li>English Communication <span class="tag">52 students</span></li>
+        </ul>
+        <button class="submit-btn" id="addCourseBtn">+ Add New Course</button>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Teachers - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Admin</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="admin-dashboard.html">Dashboard</a></li>
+        <li><a href="admin-students.html">Students</a></li>
+        <li class="active"><a href="admin-teachers.html">Teachers</a></li>
+        <li><a href="admin-courses.html">Courses</a></li>
+        <li><a href="admin-reports.html">Reports</a></li>
+        <li><a href="admin-activity.html">Activity Logs</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>Manage Teachers</h1>
+      <div class="panel">
+        <ul class="list">
+          <li>Dr. Meera Nair <span class="tag">Mathematics</span></li>
+          <li>Prof. Suresh Kumar <span class="tag">Mathematics</span></li>
+          <li>Dr. Anjali Rao <span class="tag">Physics</span></li>
+          <li>Ms. Priya Das <span class="tag">English</span></li>
+        </ul>
+        <button class="submit-btn" id="addTeacherBtn">+ Add New Teacher</button>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

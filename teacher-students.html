@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Students - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Teacher</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="teacher-dashboard.html">Dashboard</a></li>
+        <li><a href="teacher-classes.html">My Classes</a></li>
+        <li><a href="teacher-attendance.html">Attendance</a></li>
+        <li><a href="teacher-assignments.html">Assignments</a></li>
+        <li><a href="teacher-exams.html">Exams & Marks</a></li>
+        <li class="active"><a href="teacher-students.html">Students</a></li>
+      </ul>
+    </aside>
+
+    <main class="dashboard-content">
+      <h1>Students</h1>
+      <div class="panel">
+        <ul class="list">
+          <li>Aravind K <span class="tag">Attendance: 88%</span></li>
+          <li>Divya S <span class="tag">Attendance: 91%</span></li>
+          <li>Hari Priya <span class="tag due">Attendance: 68%</span></li>
+          <li>Karthik R <span class="tag">Attendance: 85%</span></li>
+          <li>Meena S <span class="tag">Attendance: 79%</span></li>
+        </ul>
+      </div>
+    </main>
+  </div>
+  <script src="dashboard.js"></script>
+  <script src="teacher.js"></script>
+</body>
+</html>

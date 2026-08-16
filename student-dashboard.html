@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard - ClassCompass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">ClassCompass</div>
+    <nav>
+      <ul>
+        <li><span id="welcomeUser">Welcome, Student</span></li>
+        <li><a href="index.html" class="login-btn">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+  <ul>
+    <li class="active"><a href="student-dashboard.html">Dashboard</a></li>
+    <li><a href="student-courses.html">My Courses</a></li>
+    <li><a href="student-attendance.html">Attendance</a></li>
+    <li><a href="student-assignments.html">Assignments</a></li>
+    <li><a href="student-grades.html">Grades</a></li>
+    <li><a href="student-ai-insights.html">AI Insights</a></li>
+  </ul>
+</aside>
+    <main class="dashboard-content">
+      <h1>Student Dashboard</h1>
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <h3>Attendance</h3>
+          <p class="stat-number">82%</p>
+        </div>
+        <div class="stat-card">
+          <h3>Courses Enrolled</h3>
+          <p class="stat-number">5</p>
+        </div>
+        <div class="stat-card">
+          <h3>Assignments Due</h3>
+          <p class="stat-number">3</p>
+        </div>
+        <div class="stat-card">
+          <h3>Overall Grade</h3>
+          <p class="stat-number">B+</p>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel">
+          <h2>My Courses</h2>
+          <ul class="list">
+            <li>Integral Calculus <span class="tag">Ongoing</span></li>
+            <li>Complex Analysis <span class="tag">Ongoing</span></li>
+            <li>Engineering Physics <span class="tag">Ongoing</span></li>
+            <li>English Communication <span class="tag">Ongoing</span></li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h2>Pending Assignments</h2>
+          <ul class="list">
+            <li>Calculus Assignment 3 <span class="tag due">Due in 2 days</span></li>
+            <li>Physics Lab Report <span class="tag due">Due in 5 days</span></li>
+            <li>English Essay <span class="tag due">Due in 7 days</span></li>
+          </ul>
+        </section>
+
+        <section class="panel ai-panel">
+          <h2>AI Recommendations</h2>
+          <p>⚠️ Your attendance in <strong>Complex Analysis</strong> is 68% — below the safe threshold.</p>
+          <p>📈 Your assignment scores have improved 12% over the last month. Keep it up!</p>
+          <p>💡 Suggested focus area: revise limits and continuity before the next Calculus test.</p>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
